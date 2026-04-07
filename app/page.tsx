@@ -60,7 +60,7 @@ export default function Home() {
             <div>
               <label className="block text-sm font-medium text-slate-400 mb-2">Personnalized Alias</label>
               <div className="flex items-center bg-slate-950 border border-slate-800 rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-indigo-500/50 transition-all">
-                <span className="pl-3 text-slate-500 text-sm hidden sm:inline">my-app.com/</span>
+                <span className="pl-3 text-slate-500 text-sm hidden sm:inline">mp-5-2-chi.vercel.app</span>
                 <input
                   type="text"
                   placeholder="my-alias"
