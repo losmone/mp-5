@@ -2,7 +2,6 @@
 import getCollection, { LINKS_COLLECTION } from "@/db";
 
 export async function createShortLink(url: string, alias: string) {
-    // Dans createShortLink
     try {
         new URL(url); // Verify if the format is a valid URL (e.g., https://...)
     } catch (e) {
@@ -10,7 +9,7 @@ export async function createShortLink(url: string, alias: string) {
     }
     const linksCollection = await getCollection(LINKS_COLLECTION);
 
-    // Verify if the alias is already used (Requirement 3 of the project)
+    // Verify if the alias is already used
     const existing = await linksCollection.findOne({ alias: alias });
     if (existing) {
         throw new Error("This alias is already used. Please choose another one.");
